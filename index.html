@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<meta>
+<title> Estructura HTML con secciones</title>
+<style> 
+  *{
+ margin: 0;
+ padding: 0;
+ box-sizing: borden-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	line-heigth: 1,6;
+}
+header {
+	background: #002940;
+	color: #fff;
+	padding: 20px;
+}
+
+section {
+	padding: 40px;
+	min-height: 200px;
+}
+#inicio {
+	background: #e2e2e2;
+}
+#servicios {
+	background: #8a2be2;
+}
+#contacto {
+	background: #ccc;
+}
+footer {
+	background: #8a2be2;
+	color: #fff;
+	text-align: center;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Mi página web</h1>
+
+<form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Buscador</button>
+      </form>
+
+<nav>
+	<ul>
+		<li><href="#inicio">Inicio</href="#inicio"></li>
+		<li><href="#servicios">Servicios</href="#servicios"></li>
+		<li><href="#contacto">Contacto</href="#contacto"></li>
+	</ul>
+</nav>
+</header>
+<img src="imagen.jpg" class="card-img-top" alt="prueba de clase">
+
+
+<section id="inicio">
+<h2>Inicio</h2>
+<p>Bienvenido a mi página web bro</p>
+
+<button type="button" class="btn btn-secondary">NO LO PULSES</button>
+
+</section>
+
+<section id="servicios">
+<h2>Inicio</h2>
+<p>Ofrecemos distintos servicios adaptados</p>
+</section>
+
+<section id="contacto">
+<h2>Inicio</h2>
+<p>Puedes ponerte en contacto conmigo a través del siguiente correo: correo@gmail.com</p>
+
+
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToCBOL5y-1S7PfqjkfmQRxzCS8VrDiX-KuKg&s" class="card-img-top" alt="servicios ofrecidos">
+  <div class="card-body">
+    <h5 class="card-title">Tarjeta de entrada</h5>
+    <p class="card-text">No se que poner aquí pero hola.</p>
+    <a href="#" class="btn btn-primary">Redes sociales</a>
+  </div>
+</div>
+
+</section>
+
+<img src="https://www.agilitypr.com/wp-content/uploads/2018/10/publicity-1.jpg" class="card-img-top" alt="prueba de clase">
+
+<footer>
+
+<p>2025 Zinedine</p>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
